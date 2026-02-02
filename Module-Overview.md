@@ -4,7 +4,7 @@ CryWireless V2 consists of 5 core modules plus optional LCD support.
 
 ## Core Modules
 
-### 1️⃣ WiFi Attack Module
+### WiFi Attack Module
 **Purpose**: WiFi network penetration testing
 
 **Features**:
@@ -13,11 +13,9 @@ CryWireless V2 consists of 5 core modules plus optional LCD support.
 - Multiple attack types
 - Real-time network discovery
 
-**Learn More**: [[WiFi Attack Module]]
-
 ---
 
-### 2️⃣ BLE Attack Module
+### BLE Attack Module
 **Purpose**: Bluetooth Low Energy spam attacks
 
 **Features**:
@@ -26,11 +24,9 @@ CryWireless V2 consists of 5 core modules plus optional LCD support.
 - Google Fast Pair
 - SwiftPair (Windows)
 
-**Learn More**: [[BLE Attack Module]]
-
 ---
 
-### 3️⃣ Bluetooth Scanner
+### Bluetooth Scanner
 **Purpose**: Device discovery and reconnaissance
 
 **Features**:
@@ -39,11 +35,9 @@ CryWireless V2 consists of 5 core modules plus optional LCD support.
 - Dual-mode detection
 - Real-time updates
 
-**Learn More**: [[Bluetooth Scanner Module]]
-
 ---
 
-### 4️⃣ Handshake Capture
+### Handshake Capture
 **Purpose**: WPA/WPA2 handshake capture
 
 **Features**:
@@ -52,11 +46,9 @@ CryWireless V2 consists of 5 core modules plus optional LCD support.
 - 4-way handshake verification
 - File export
 
-**Learn More**: [[Handshake Capture Module]]
-
 ---
 
-### 5️⃣ IR Explorer
+### IR Explorer
 **Purpose**: Infrared signal transmission
 
 **Features**:
@@ -65,11 +57,9 @@ CryWireless V2 consists of 5 core modules plus optional LCD support.
 - Batch execution
 - Flipper Zero format support
 
-**Learn More**: [[IR Explorer Module]]
-
 ---
 
-### 📟 LCD Display (Optional)
+### LCD Display (Optional)
 **Purpose**: Real-time status display
 
 **Features**:
@@ -77,8 +67,6 @@ CryWireless V2 consists of 5 core modules plus optional LCD support.
 - Attack progress
 - Status messages
 - Error notifications
-
-**Learn More**: [[LCD Display Setup]]
 
 ## Module Comparison
 
@@ -91,12 +79,3 @@ CryWireless V2 consists of 5 core modules plus optional LCD support.
 | IR Explorer | IR transmitter | No | Easy |
 | LCD Display | I2C LCD | No | Easy |
 
-## Quick Module Selection Guide
-
-**For WiFi Testing**: Use [[WiFi Attack Module]] or [[Handshake Capture Module]]
-
-**For Bluetooth Testing**: Use [[Bluetooth Scanner Module]] or [[BLE Attack Module]]
-
-**For IR/RF Testing**: Use [[IR Explorer Module]]
-
-**For Visual Feedback**: Add [[LCD Display Setup]]
