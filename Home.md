@@ -10,9 +10,7 @@
 ## About
 CryWireless V2 is a modular penetration testing toolkit for WiFi, Bluetooth, and IR security research.
 
-**Legal Notice**: For authorized testing only. See [[Legal & Ethics]] page.
-
-## Features at a Glance
+## Features
 - WiFi Attack Suite (Dual-band)
 - BLE Spam Attacks
 - Bluetooth/BLE Scanner
@@ -32,8 +30,3 @@ CryWireless V2 is a modular penetration testing toolkit for WiFi, Bluetooth, and
 - Monitor mode capable WiFi adapter
 - Python 3.7+
 - See [[Installation Guide]] for details
-
-## Need Help?
-- [[Troubleshooting]]
-- [[FAQ]]
-- [Open an Issue](link)
