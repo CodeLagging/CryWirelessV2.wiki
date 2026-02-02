@@ -137,27 +137,15 @@ ls -l /dev/ttyUSB0
 sudo usermod -a -G dialout $USER
 ```
 
-## Advanced Usage
-
-### Custom Commands
-Modify `ble_module.py` to send custom commands:
-```python
-def uart_command(self, cmd):
-    s.write((cmd + "\r").encode())
-```
-
-### Timing Adjustments
-Change attack duration or intervals in firmware.
-
 ## Legal & Ethical Use
 
-⚠️ **Legal Warning**
+**Legal Warning**
 - Only use in controlled environments
 - Obtain permission from device owners
 - May violate anti-spam laws
 - Can disrupt legitimate pairing
 
-✅ **Legitimate Uses**
+**Legitimate Uses**
 - Security research
 - Testing BLE filtering
 - Awareness demonstrations
