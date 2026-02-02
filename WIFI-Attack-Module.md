@@ -85,34 +85,6 @@ Attack Mode: 5
 Select: 1 (Network Flood) or 2 (WIDS)
 ```
 
-## Advanced Usage
-
-### Custom Interface
-```bash
-# Use specific adapter
-wlan1
-
-# Use monitor interface directly
-wlan1mon
-```
-
-### Single Band Scanning
-Modify `wifi_module.py`:
-```python
-# 2.4GHz only
-channels = list(range(1, 14))
-
-# 5GHz only
-channels = [36, 40, 44, 48, ...]
-```
-
-### Channel Targeting
-For known target channel:
-```python
-# Lock to specific channel
-self.set_channel(6)
-# Comment out channel hopping
-```
 
 ## Tips & Best Practices
 
