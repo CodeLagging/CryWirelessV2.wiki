@@ -109,11 +109,3 @@ iwconfig
 # Check monitor mode support
 iw list | grep monitor
 ```
-
-## Troubleshooting Installation
-See [[Troubleshooting]] page for common installation issues.
-
-## Platform-Specific Notes
-- [[Installation on Raspberry Pi OS]]
-- [[Installation on Kali Linux]]
-- [[Installation on Ubuntu]]
