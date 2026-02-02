@@ -89,8 +89,8 @@ sudo usermod -a -G dialout $USER
 
 ### Clone Repository
 ```bash
-git clone https://github.com/yourusername/CryWireless-V2.git
-cd CryWireless-V2
+git clone https://github.com/CodeLagging/CryWirelessV2.git
+cd CryWirelessV2
 ```
 
 ### Reboot
