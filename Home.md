@@ -6,7 +6,6 @@
 - [[Getting Started]]
 - [[Installation Guide]]
 - [[Module Overview]]
-- [[Quick Start Tutorial]]
 
 ## About
 CryWireless V2 is a modular penetration testing toolkit for WiFi, Bluetooth, and IR security research.
